@@ -57,7 +57,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     weapon: "GHK G5",
     ops: 78,
     joined: 2011,
-    avatar: "operators/badwolf.jpeg",
+    avatar: "./public/operators/BadWolf.jpeg",
     replicaImg: "https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=600&q=80",
     loadoutImg: "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80",
     bio: "Líder de esquadra e membro fundador do G.A.F.A., especialista em coordenação tática e operações Milsim em Ferreira do Alentejo."
