@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import Image from 'next/image';
 import {
   Shield,
@@ -179,6 +179,12 @@ const EVENTS = [
 ];
 
 export default function Home() {
+
+  const [currentYear, setCurrentYear] = useState<number | null>(null);
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
+
   const [selectedMember, setSelectedMember] = useState<TeamMember | null>(null);
   const [activeEventIndex, setActiveEventIndex] = useState(0);
 
@@ -609,7 +615,7 @@ export default function Home() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-zinc-900 pt-8 text-center text-xs text-gray-600">
-          © {new Date().getFullYear()} G.A.F.A. - Grupo de Airsoft de Ferreira do Alentejo. Todos os direitos reservados.
+          © {currentYear ?? ''} G.A.F.A. - Grupo de Airsoft de Ferreira do Alentejo. Todos os direitos reservados.
         </div>
       </footer>
 
